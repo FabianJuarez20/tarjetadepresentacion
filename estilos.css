@@ -1,0 +1,60 @@
+/* Fondo, tipo y tamaño de letra */
+body {
+  background-color: #c9adf7;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #1f1230;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Selector de id: la tarjeta (contenedor) */
+#tarjeta {
+  max-width: 650px;
+  margin: 20px auto;
+  background-color: #ffffff;
+  border: 3px solid #3d1766;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* Selectores de clase */
+.encabezado {
+  background-color: #4f2d73;
+  padding: 25px;
+  text-align: center;
+}
+
+/* Color y centrado del título principal */
+h1 {
+  color: #ffffff;
+  text-align: center;
+  font-size: 32px;
+  margin: 0;
+}
+
+.foto {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #c9adf7;
+  margin-top: 15px;
+}
+
+.contenido {
+  padding: 20px 35px;
+}
+
+h2 {
+  color: #4f2d73;
+  border-bottom: 2px solid #c9adf7;
+  margin-top: 25px;
+}
+
+.artistas {
+  background-color: #4f2d73;
+  color: #ffffff;
+  padding: 10px 35px;
+}
